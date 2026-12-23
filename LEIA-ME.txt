@@ -1,0 +1,44 @@
+SHARK TRAINING — NOVA BASE COM DETECTOR CORPORAL
+================================================
+
+CONTEÚDO
+- index.html: aplicativo completo em uma única página.
+- manifest.json, sw.js e ícones: instalação PWA e cache básico.
+
+DETECTOR CORPORAL
+- Acesse pelo menu lateral > Detector corporal ou pelo atalho na página de musculação.
+- Usa MediaPipe Pose Landmarker para estimar articulações e desenhar o esqueleto em tempo real.
+- Exercícios disponíveis: agachamento, flexão de braço, abdominal, prancha e afundo.
+- Nas repetições, a contagem usa a mudança entre posição inicial e amplitude do movimento, com intervalo mínimo entre repetições.
+- Na prancha, o cronômetro só avança enquanto o alinhamento estimado é reconhecido.
+- Sensibilidade ajustável, troca entre câmera frontal/traseira, feedback de enquadramento e salvamento no histórico.
+- Requer internet na primeira carga do modelo e acesso à câmera. O processamento roda no navegador; não envia vídeo para um servidor do SHARK.
+- Publique em HTTPS, permita o uso da câmera e mantenha a página do detector aberta durante a série.
+- Posicione o celular de lado para flexão, agachamento, abdominal e prancha; deixe as articulações relevantes visíveis. O detector pode errar com pouca luz, roupa que se confunde com o fundo, oclusões ou ângulos muito diferentes.
+- A estimativa de pose não substitui orientação profissional nem garante avaliação biomecânica. Use como auxílio de contagem e percepção do movimento, não como diagnóstico ou garantia de execução correta.
+
+PUBLICAÇÃO
+1. Crie um repositório novo no GitHub (ou use um repositório de teste).
+2. Extraia este ZIP.
+3. Envie TODOS os arquivos que estão dentro da pasta para a raiz do repositório.
+4. Faça Commit changes.
+5. Em Settings > Pages, escolha Deploy from a branch, branch main e pasta /(root).
+6. Aguarde a publicação e abra o endereço HTTPS no Chrome do Android.
+7. Use o menu do Chrome > Adicionar à tela inicial/Instalar aplicativo.
+
+GPS E MAPAS
+- Geolocalização exige HTTPS e permissão concedida.
+- O mapa escuro usa tiles CARTO/OpenStreetMap; satélite usa Esri World Imagery.
+- Mantenha o app aberto e a tela ativa durante o GPS. O Android pode suspender uma PWA em segundo plano.
+- O mapa e a biblioteca Leaflet são carregados pela internet; o GPS não funciona offline.
+- Confira as atribuições exibidas no mapa e os termos/limites dos provedores antes de uso público em grande escala.
+
+DADOS
+- Esta versão nova usa uma chave de armazenamento diferente da versão antiga.
+- Os dados antigos NÃO são migrados automaticamente. Exporte o backup da versão antiga antes de abandoná-la.
+- O importador desta nova base aceita backups desta estrutura; backups antigos podem exigir conversão.
+
+VALIDAÇÃO
+- Sintaxe do JavaScript verificada com Node.js.
+- Integridade do ZIP verificada.
+- Ainda é necessário testar câmera, desempenho e contagem em um aparelho real; a precisão depende do enquadramento e das condições de captura.
