@@ -42,3 +42,9 @@ VALIDAÇÃO
 - Sintaxe do JavaScript verificada com Node.js.
 - Integridade do ZIP verificada.
 - Ainda é necessário testar câmera, desempenho e contagem em um aparelho real; a precisão depende do enquadramento e das condições de captura.
+
+
+IDENTIDADE VISUAL
+- A imagem enviada pelo usuário foi aplicada como marca principal do cabeçalho e do menu lateral.
+- A mesma arte foi usada nos ícones instaláveis de 192 px e 512 px.
+- O cache do PWA foi atualizado para carregar os novos arquivos.
